@@ -1,0 +1,66 @@
+{
+  "vehicles": {
+    "bicycle": {
+      "model": "vehicles/bicycle.glb",
+      "lod": "vehicles/bicycle.lod1.glb",
+      "count": 8
+    },
+    "bus": {
+      "model": "vehicles/bus.glb",
+      "lod": "vehicles/bus.lod1.glb",
+      "count": 8
+    },
+    "hero": {
+      "model": "vehicles/hero.glb",
+      "count": 2
+    },
+    "kick": {
+      "model": "vehicles/kick.glb",
+      "lod": "vehicles/kick.lod1.glb",
+      "count": 10
+    },
+    "police": {
+      "model": "vehicles/police.glb",
+      "lod": "vehicles/police.lod1.glb",
+      "count": 3
+    },
+    "rival": {
+      "model": "vehicles/rival.glb",
+      "lod": "vehicles/rival.lod1.glb",
+      "count": 12
+    },
+    "sedan": {
+      "model": "vehicles/sedan.glb",
+      "lod": "vehicles/sedan.lod1.glb",
+      "count": 40
+    },
+    "suv": {
+      "model": "vehicles/suv.glb",
+      "lod": "vehicles/suv.lod1.glb",
+      "count": 26
+    },
+    "taxi": {
+      "model": "vehicles/taxi.glb",
+      "lod": "vehicles/taxi.lod1.glb",
+      "count": 24
+    },
+    "truck": {
+      "model": "vehicles/truck.glb",
+      "lod": "vehicles/truck.lod1.glb",
+      "count": 12
+    },
+    "van": {
+      "model": "vehicles/van.glb",
+      "lod": "vehicles/van.lod1.glb",
+      "count": 14
+    }
+  },
+  "people": {
+    "clerk": "people/clerk.glb",
+    "courier": "people/courier.glb",
+    "driver": "people/driver.glb",
+    "ped": "people/ped.glb",
+    "police": "people/police.glb",
+    "worker": "people/worker.glb"
+  }
+}
